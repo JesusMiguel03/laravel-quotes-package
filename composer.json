@@ -1,0 +1,49 @@
+{
+  "name": "jesusdefreitas/quotes-package",
+  "description": "Laravel package for DummyJSON quotes API",
+  "type": "library",
+  "require": {
+    "php": "^8.2",
+    "illuminate/support": "^10.0|^11.0|^12.0",
+    "saloonphp/saloon": "^3.0"
+  },
+  "require-dev": {
+    "pestphp/pest": "^2.0",
+    "orchestra/testbench": "^9.0|^10.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Jesusdefreitas\\QuotesPackage\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Jesusdefreitas\\QuotesPackage\\Tests\\": "tests/"
+    }
+  },
+  "authors": [
+    {
+      "name": "Jesus De Freitas"
+    }
+  ],
+  "minimum-stability": "stable",
+  "prefer-stable": true,
+  "config": {
+    "allow-plugins": {
+      "pestphp/pest-plugin": true
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "Jesusdefreitas\\QuotesPackage\\Providers\\QuoteServiceProvider"
+      ],
+      "aliases": {
+        "Quote": "Jesusdefreitas\\QuotesPackage\\Facades\\Quote"
+      }
+    }
+  },
+  "scripts": {
+    "test": "pest"
+  }
+}
